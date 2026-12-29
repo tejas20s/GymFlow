@@ -1,0 +1,9 @@
+{
+  "name": "GymFlow Daily Expiry Reminder",
+  "nodes": [
+    {"parameters":{"rule":{"interval":[{"field":"cronExpression","expression":"0 9 * * *"}]}},"name":"Every day 9 AM","type":"n8n-nodes-base.scheduleTrigger","typeVersion":1,"position":[200,300]},
+    {"parameters":{"url":"={{$env.GYMFLOW_API_URL}}/api/expiry","sendHeaders":true,"headerParameters":{"parameters":[{"name":"Authorization","value":"=Bearer {{$env.GYMFLOW_API_TOKEN}}"}]}},"name":"Fetch Expiry Records","type":"n8n-nodes-base.httpRequest","typeVersion":4,"position":[440,300]}
+  ],
+  "connections":{"Every day 9 AM":{"main":[[{"node":"Fetch Expiry Records","type":"main","index":0}]]}},
+  "active":false
+}
