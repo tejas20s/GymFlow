@@ -2,20 +2,9 @@
 .login-admin-link a,.platform-registration{color:#711D35;font-weight:700}
 .platform-shell{min-height:100vh;background:#F8F5EF}
 .platform-header{height:72px;padding:0 28px;background:white;border-bottom:1px solid #e9e4df;display:flex;align-items:center;justify-content:space-between}
-.platform-header .secondary{gap:8px}
 .platform-content{max-width:1440px;margin:0 auto;padding:28px}
-.platform-content .page-heading{align-items:center}
-.platform-content .panel{overflow:hidden}
-.platform-content .table-wrap td{vertical-align:top}
 .platform-owner,.platform-registration{display:block;font-size:11px;margin-top:5px}
 .platform-owner{color:#777}
 .platform-input,.platform-select{min-height:36px;max-width:150px;padding:6px 8px;border:1px solid #ddd5d0;border-radius:8px;background:white}
 .platform-select{max-width:130px}
-.platform-content .alert{margin-bottom:14px}
 .form-grid label small{font-size:11px;font-weight:400;color:#777}
-@media(max-width:900px){
-  .platform-content{padding:20px 14px}
-  .platform-header{padding:0 14px}
-  .platform-content .table-wrap{overflow-x:auto}
-  .platform-content table{min-width:900px}
-}
